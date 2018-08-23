@@ -1,6 +1,6 @@
 # Setting up the Arduino IDE to talk to your Teensy
 
-## Start up the Ardiono IDE
+## Start up the Arduino IDE
 ### Update your boards and libraries if necessary. 
 
 There is a Board Manager and Library Manager in the IDE, and the Arduino software will alert you if updates are present. You can also go to the **Tools=>Board=>Board Manager...** or the **SKetch=>Include Library=>Manage Library** and do this manually.
