@@ -23,7 +23,9 @@ If you don't want to install this software, or have trouble, you can ask someone
 
 
 *  [Install the Teensy Software](https://github.com/anyconhhv/HIDtool/wiki/Installing-Teensy-Software) 
-*   Connect the Teensy to your computer and set up the Arduino IDE
+*   Connect the Teensy to your computer and test to make sure you can [Program your Teensy](https://github.com/anyconhhv/HIDtool/wiki/Programming-your-Teensy-using-the-Arduino-IDE) 
+*  [Assemble the HIDtool]
+
 
 
 
