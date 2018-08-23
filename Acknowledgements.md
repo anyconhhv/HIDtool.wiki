@@ -6,11 +6,12 @@ Brandon Geise was helpful with his [project](https://gist.github.com/coldfusion3
 
 I also liked Elie Bursztein's  [ideas](https://elie.net/blog/security/what-are-malicious-usb-keys-and-how-to-create-a-realistic-one)
 
-Other inspirational sites
+Other inspirational sites/projects
 
 * [The Paensy Project](https://github.com/Ozuru/Paensy)
 * [Pateensy](https://github.com/Screetsec/Pateensy)
 * [Peensy](https://www.offensive-security.com/offsec/advanced-teensy-penetration-testing-payloads/)
 * [penteesy](https://matterpreter.com/penteesy/)
+* [Kautilya](https://github.com/samratashok/Kautilya)
 
 I hope this gives you a start 
