@@ -64,7 +64,7 @@ It also only executes the payload once.
  
 The sleep_and_launch routine i written to be OS independent.
 
-## [9] - Sleep and Notebook
+## [9] - Sleep and Notebook [Windows]
 
 This payload is similar to #8 except instead of executing payload #5, it executes a Windows payload #3.
 
