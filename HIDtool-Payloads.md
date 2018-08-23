@@ -4,7 +4,7 @@ These particular payloads were chosen to demonstrate a variety of methods which 
 
 In general, the LED turns on when a payload is executing, and turns off when done.
 
-## [0] - DO nothing
+## [0] - Do nothing
 
 This payload does nothing. It's useful when you are writing or experimenting with the payloads, and want to leave HIDtool plugged into your computer.
 
