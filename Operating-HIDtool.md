@@ -17,7 +17,7 @@ If the tool is assempled as per the instructions, the Arduino pin 12 is DIP swit
 
 
 # Payloads - the number is the value of the DIP switches
-* [0] - DO nothing
+* [0] - Do nothing
 * [1] - Mouse Jiggle
 * [2] - Prank
 * [3] - Notebook [Windows]
