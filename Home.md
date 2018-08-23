@@ -38,5 +38,6 @@ Install the HIDtool firmware according to [Our instructions](https://github.com/
 
 ## Operating the Tool
 
+Please see [The page on operating HIDtool](https://github.com/anyconhhv/HIDtool/wiki/Operating-HIDtool)
 
 
