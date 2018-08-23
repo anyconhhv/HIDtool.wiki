@@ -1,6 +1,9 @@
 First of all, I have to thank IronGeek and his [PHUKD project](http://www.irongeek.com/security/programmable-hid-usb-keystroke-dongle.htm). That started everything.
 
-Samy provided some code for [MacOS](http://samy.pl/usbdriveby/ )
+Second - almost all of my code is borrowed. I just pieced it together and modified a few things. I hope it still works. No promises, though...
+
+Samy provided some great code for [MacOS](http://samy.pl/usbdriveby/ ) and he does more with it. Check it out.
+
 
 Brandon Geise was helpful with his [project](https://gist.github.com/coldfusion39/4761f1494873d14d1147)
 
