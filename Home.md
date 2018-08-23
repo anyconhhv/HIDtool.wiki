@@ -2,6 +2,9 @@
 
 This is a workshop for the Albany ANYCON security conference. These are the instructions on how to make a HID (Human Interface Device) attack tool using an Arduino which pretends to be a keyboard and mouse.
 
+There is only a little new material here. Please see the Acknowledgement section for those on whose shoulders I stand. But IronGeek's influence was the most importance.
+
+
 ## Materials provided to workshop attendees:
 * A Teensy LC
 * A 4-position DIP switch
