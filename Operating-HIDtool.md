@@ -28,3 +28,5 @@ If the tool is assempled as per the instructions, the Arduino pin 12 is DIP swit
 * [8] - Sleep & Top [Linux]
 * [9] - Sleep and Notebook
 * [15] - Print list
+
+For more detailed information of the payloads, see [the payload page](https://github.com/anyconhhv/HIDtool/wiki/HIDtool-Payloads)
