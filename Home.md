@@ -9,8 +9,9 @@ This is a workshop for the Albany ANYCON security conference. These are the inst
 ## You will also need the following tools:
 
 * A soldering iron and solder
-* Wire strippers
-* Small knife for trimming the tape
+* Wire strippers and/or cutters.
+* Small knife/scissors for trimming
+* A multimeter to test your connections (ask for help)
 
 ## And some materials that you can pick up at the workshop:
 
