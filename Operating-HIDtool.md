@@ -10,3 +10,21 @@ Once you know which payload you want, set the switches. You can press the reset 
 
 The exploits are designed to provide a template and sample code, using a variety of different methods. 
 
+# The DIP switches
+The DIP switches are binary. Switches have binary values, i.e. 1, 2, 4 and 8. The values are added up to specify the desired payload. All switches up is 15. 
+
+If the tool is assempled as per the instructions, the Arduino pin 12 is DIP switch 1, 11 is 2, 10 is 3, and 9 is switch 4 - which has the value of 8. So to get payload 10, you need DIP switches 2 (value 2) and 4 (value 8). These would the the Arduino pins 11 and 9. 
+
+
+# Payloads - the number is the value of the DIP switches
+* [0] - DO nothing
+* [1] - Mouse Jiggle
+* [2] - Prank
+* [3] - Notebook [Windows]
+* [4] - MYTHUMB\Myscript.bat [WIndows]
+* [5] - Top [Linux]
+* [6] - Terminal [MacOS]
+* [7] - Powershell [Windows]
+* [8] - Sleep & Top [Linux]
+* [9] - Sleep and Notebook
+* [15] - Print list
