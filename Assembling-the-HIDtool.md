@@ -22,7 +22,9 @@ I like having the DIP switch oriented the correct way, so I marked the side that
 
 ![Marked switch](https://github.com/anyconhhv/HIDtool/blob/master/doc/images/mark.jpg)
 
-I stripped an ince of insulation from a wire and soldered it to one of the 4 pins/legs that will be connected to ground (the side that is marked with a Sharpie)
+**Update: You may find it easier to bend the 4 pins into a straight line, and solder the wire to these pins. Alternately, you can bend the 4 pins over the wire before you solder them. If the final result lays flat, the device will look neater and it will sit better on the board.**
+
+I stripped an inch of insulation from a wire and soldered it to one of the 4 pins/legs that will be connected to ground (the side that is marked with a Sharpie)
 ![Solder one wire](https://github.com/anyconhhv/HIDtool/blob/master/doc/images/solder1.jpg)
 
 Then bend the wire you soldered and the other 3 pins over the bare wire, and then solder all four of these legs to the wire. Make sure you have extra wire at the end.
